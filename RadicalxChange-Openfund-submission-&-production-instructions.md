@@ -35,3 +35,4 @@ We recommend to take an additional look at the following:
 - [ ] Paying as Guest (without having set up an account) is not supported.
 - [ ] Google Analytics has not been tested, although support for it exists in the project
 - [ ] Adding pagination or infinite scrolling to all pages which load projects/businesses would be required if lots of projects are added.
+- [ ] Responsive design issues on mobile - header bar needs to be redesigned to minimize compression of elements (logo, sign up, login and fonts). Sign Up form modal needs to be re-formatted to remove horizontal scrolling.

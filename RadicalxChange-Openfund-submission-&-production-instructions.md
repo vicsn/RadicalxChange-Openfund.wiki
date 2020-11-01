@@ -29,7 +29,7 @@ We recommend to take an additional look at the following:
 - [ ] CLR matching amounts should be tested for correctness after test payments have been sent through Stripe
 - [ ] "Registration" and "Thank You" emails have been tested successfully, as well as sending a test payment. We did not set up any "Openfund Updates per Round" emails, and we suggest those are done manually by the RxC team.
 - [ ] Connections to Sendgrid and Stripe APIs could not be fully tested without paid/verified accounts. We have noted that Sendgrid emails didn't always arrive to Hotmail or Protonmail accounts, therefore it is desirable that even if the accounts are fully configured, Sendgrid is regularly monitored.
-- [ ] The hex colour of the RxC logo should be updated to get consistency with header and footer background
+- [ ] The hex colour of the RxC logo is not consistent with the header/footer. This should be updated to get consistency with header and footer background colour.
 - [ ] Some hovers on links need to be changed for accessibility
 - [ ] submitting a phone number during registration is not supported
 - [ ] Paying as Guest (without having set up an account) is not supported

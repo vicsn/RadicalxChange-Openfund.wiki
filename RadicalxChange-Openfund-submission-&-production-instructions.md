@@ -28,7 +28,7 @@ We recommend to take an additional look at the following:
 - [ ] The "donation_received" field of the company CSV is not being loaded, donations for new projects are by default set to 0
 - [ ] CLR matching amounts should be tested for correctness after test payments have been sent through Stripe
 - [ ] "Registration" and "Thank You" emails have been tested successfully, as well as sending a test payment. We did not set up any "Openfund Updates per Round" emails, and we suggest those are done manually by the RxC team.
-- [ ] Connections to Sendgrid and Stripe APIs could not be fully tested without paid/verified accounts. We have noted that Sendgrid emails didn't always arrive to Hotmail or Protonmail accounts, therefore it is desirable that even if the accounts are fully configured, Sendgrid is regularly monitored.
+- [ ] Connections to Sendgrid and Stripe APIs could not be fully tested without paid/verified accounts. We have noted that Sendgrid emails didn't always arrive to Hotmail or Protonmail accounts but did work for Gmail, therefore it is desirable that even if the accounts are fully configured, Sendgrid is regularly monitored.
 - [ ] The hex colour of the RxC logo is not consistent with the header/footer. This should be updated to get consistency with header and footer background colour.
 - [ ] Some hovers on links need to be changed for accessibility
 - [ ] submitting a phone number during registration is not supported

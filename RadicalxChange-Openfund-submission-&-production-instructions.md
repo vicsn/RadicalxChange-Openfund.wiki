@@ -1,5 +1,5 @@
 ## Introduction
-welcome to the RadicalxChange Openfund! While the current state of the project as of the creation date of this issue is in a workable state, a number of elements should still be reviewed before going live. Fictitious projects have been populated with stock images, these and their accompanying copy will need to be changed. See a preview app at: [https://matchfund.app](https://matchfund.app)
+Welcome to the RadicalxChange Openfund! While the current state of the project as of the creation date of this issue is in a workable state, a number of elements should still be reviewed before going live. Fictitious projects have been populated with stock images, these and their accompanying copy will need to be changed. See a preview app at: [https://matchfund.app](https://matchfund.app)
 
 ## Setup instructions
 See the README.md file for setup instructions.

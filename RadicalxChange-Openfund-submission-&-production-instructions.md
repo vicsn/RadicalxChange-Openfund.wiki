@@ -30,8 +30,8 @@ We recommend to take an additional look at the following:
 - [ ] "Registration" and "Thank You" emails have been tested successfully, as well as sending a test payment. We did not set up any "Openfund Updates per Round" emails, and we suggest those are done manually by the RxC team.
 - [ ] Connections to Sendgrid and Stripe APIs could not be fully tested without paid/verified accounts. We have noted that Sendgrid emails didn't always arrive to Hotmail or Protonmail accounts but did work for Gmail, therefore it is desirable that even if the accounts are fully configured, Sendgrid is regularly monitored.
 - [ ] The hex colour of the RxC logo is not consistent with the header/footer. This should be updated to get consistency with header and footer background colour.
-- [ ] Some hovers on links need to be changed for accessibility
-- [ ] submitting a phone number during registration is not supported
-- [ ] Paying as Guest (without having set up an account) is not supported
+- [ ] Some hovers on links need to be changed for accessibility. These are located in the terms and conditions link in the footer "Terms & Conditions and Privacy Policy", in the Sign Up form "Already have an account? Log in here.", in the Log In form "Need to create an account? Click here!" and in the pProject Details page "Learn how our donation matching works".
+- [ ] Submitting a phone number during registration is not supported.
+- [ ] Paying as Guest (without having set up an account) is not supported.
 - [ ] Google Analytics has not been tested, although support for it exists in the project
-- [ ] Adding pagination to all pages which load projects/businesses would be required if lots of projects are added
+- [ ] Adding pagination or infinite scrolling to all pages which load projects/businesses would be required if lots of projects are added.
